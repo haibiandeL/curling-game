@@ -1,5 +1,12 @@
 # 🥌 冰壶大作战 Curling Clash
 
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/haibiandeL/curling-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/haibiandeL/curling-game/reward.svg)
+
+Bounty: [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125)
+
+
 一款单文件网页冰壶游戏，为 make.fun 赏金任务 **"Make the best curling game"** 而作。
 纯 Canvas + 原生 JavaScript，零外部依赖，双击 `index.html` 即可游玩，手机浏览器同样适配。
 
